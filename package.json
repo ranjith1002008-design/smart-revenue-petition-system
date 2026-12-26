@@ -1,0 +1,1 @@
+{"name":"petition","private":true,"scripts":{"start":"node --env-file-if-exists=../.env server.js"},"dependencies":{"express":"4.21.2","nodemailer":"^7.0.11"},"engines":{"node":">=22.13"}}
